@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua",
+    "URW Palladio L", Georgia, serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace;
+
+  --color-paper: #faf6ee;
+  --color-paper-deep: #f1e9da;
+  --color-ink: #1a1712;
+  --color-ink-soft: #574e42;
+  --color-ink-faint: #8b8070;
+  --color-rule: #ded2bd;
+  --color-accent: #93301c;
+  --color-accent-deep: #7a2717;
+  --color-moss: #3f5a44;
+  --color-gold: #a8823c;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    -webkit-text-size-adjust: 100%;
+    scrollbar-gutter: stable;
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    background-image:
+      radial-gradient(1100px 480px at 10% -8%, rgba(168, 130, 60, 0.08), transparent 62%),
+      radial-gradient(900px 400px at 94% -2%, rgba(147, 48, 28, 0.05), transparent 58%);
+    background-attachment: fixed;
+  }
+
+  ::selection {
+    background: rgba(147, 48, 28, 0.88);
+    color: #faf6ee;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  input[type="search"]::-webkit-search-decoration,
+  input[type="search"]::-webkit-search-cancel-button {
+    appearance: none;
+  }
+}
