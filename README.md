@@ -1,5 +1,7 @@
 # Folio — rare book index
 
+**Live:** https://folio-rare-books.vercel.app
+
 A search engine for **legally open digitizations of rare books**. One query fans out to five
 institutional catalogues, normalizes the results into a single schema, clusters scans that belong
 to the same edition, and deep-links to the holding library's viewer and PDF.
