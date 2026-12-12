@@ -4,8 +4,7 @@ import "./globals.css";
 import { SavedCount } from "@/components/saved-count";
 import { SOURCE_META } from "@/lib/sources/meta";
 import { SOURCE_IDS } from "@/lib/schema";
-
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "http://localhost:3000";
+import { SITE_URL } from "@/lib/site";
 
 const DESCRIPTION =
   "Search digitized rare books across the Internet Archive, Gallica, Google Books, Open Library and Project Gutenberg — then find every scan of the same edition.";
@@ -26,7 +25,7 @@ export const metadata: Metadata = {
     url: "/",
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: "Folio — rare book index",
     description: DESCRIPTION,
   },
